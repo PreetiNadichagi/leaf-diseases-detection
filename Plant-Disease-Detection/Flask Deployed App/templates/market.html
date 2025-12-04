@@ -13,31 +13,33 @@ Supplement Market
     </div>
 </div>
 <div class="row p-3">
-    {% for index in range(0,supplement_name | length) %}
-    {% if index != 4 %}
+    {% for it in items %}
     <div class="col">
-        <div class=" p-5 bg-white shadow rounded-lg" style="height: 95%;">
-        <center>
-            {% if index==3 or index==5 or index==7 or index==11 or index==15 or index==18 or index==20 or
-            index==23 or
-            index==24 or index==25 or index==28 or index==38 %}
-            <h5>Fertilizer<b style="color: green;"> (Healthy):</b></h5>
-            {% else %}
-            <h5>Supplements<b style="color: red;"> (Diseased):</b></h5>
-            {% endif %}
-            <br>
-            <img src={{supplement_image[index]}} width="200" height="250">
-            <br>
-            <br>
-            <h6>For {{disease[index]}}</h6>
-            <p>{{supplement_name[index]}}</p>
+        <div class="p-5 bg-white shadow rounded-lg" style="height: 95%;">
+            <center>
+                        {% if '_healthy' in it.disease_key.lower() %}
+                            <h5>Fertilizer <b style="color: green;">(Healthy)</b></h5>
+                        {% else %}
+                            <h5>Supplements</h5>
+                        {% endif %}
+                <br>
+                        {% if it.supplement_image %}
+                            <img src="{{ it.supplement_image }}" width="200" height="250" alt="supplement">
+                        {% elif it.sample_image %}
+                            <img src="{{ it.sample_image }}" width="200" height="250" alt="sample">
+                        {% else %}
+                            <img src="/static/default_product.png" width="200" height="250" alt="no-image">
+                        {% endif %}
+                <br><br>
+                <h6>For {{ it.disease_key.replace('___',' : ').replace('_',' ') }}</h6>
+                <p>{{ it.supplement_name }}</p>
 
-            <a target="_blank" href={{buy[index]}}><button type="button" class="btn btn-success"
-                    style="background-color: #05380b;">Buy Product</button></a>
-        </center>
+                {% if it.buy_link %}
+                    <a target="_blank" href="{{ it.buy_link }}"><button type="button" class="btn btn-success" style="background-color: #05380b;">Buy Product</button></a>
+                {% endif %}
+            </center>
+        </div>
     </div>
-</div>
-{% endif %}
-{% endfor %}
+    {% endfor %}
 </div>
 {% endblock body %}

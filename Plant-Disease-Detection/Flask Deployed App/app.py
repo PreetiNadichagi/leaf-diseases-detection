@@ -1,6 +1,6 @@
 import os
 import uuid
-from flask import Flask, redirect, render_template, request
+from flask import Flask, redirect, render_template, request, flash, url_for
 from werkzeug.utils import secure_filename
 from PIL import Image, UnidentifiedImageError
 import torchvision.transforms.functional as TF
@@ -10,6 +10,7 @@ import torch
 import pandas as pd
 import io
 from PIL import ImageOps
+from pathlib import Path
 
 
 disease_info = pd.read_csv('disease_info.csv' , encoding='cp1252')
@@ -92,6 +93,15 @@ def _extract_leaf_region(pil_img):
 
 
 app = Flask(__name__)
+app.secret_key = os.environ.get('FLASK_SECRET', 'change-me')
+# limit uploads to 16 MB
+app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024
+
+# allowed extensions for uploads
+ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg'}
+
+def allowed_file(filename):
+    return '.' in filename and filename.rsplit('.', 1)[1].lower() in ALLOWED_EXTENSIONS
 # Directory to store uploaded images
 UPLOAD_FOLDER = os.path.join(app.root_path, 'static', 'uploads')
 # Ensure the upload directory exists
@@ -123,42 +133,94 @@ def submit():
         if not filename:
             # generate a fallback filename when client didn't send one
             filename = f"upload_{uuid.uuid4().hex}.jpg"
-        file_path = os.path.join(UPLOAD_FOLDER, filename)
-        # Validate uploaded file is an image before saving
-        try:
-            # Ensure stream is at start
-            image.stream.seek(0)
-            img = Image.open(image.stream)
-            img.verify()  # verify will raise if not an image
-        except UnidentifiedImageError:
-            # return a user-friendly page without crashing the server
-            return render_template('submit.html', title="Invalid Image",
-                                   desc="The uploaded file is not a valid image. Please upload a JPG/PNG image.",
-                                   prevent="", image_url="", pred=-1, sname="", simage="", buy_link="#")
-        except Exception as e:
-            return render_template('submit.html', title="Invalid Image",
-                                   desc=f"Could not process the uploaded file: {str(e)}",
-                                   prevent="", image_url="", pred=-1, sname="", simage="", buy_link="#")
 
-        # Reset stream and save to disk
-        image.stream.seek(0)
-        image.save(file_path)
+        # check extension
+        if not allowed_file(filename):
+            flash('Invalid file type. Please upload a JPG or PNG image.', 'danger')
+            return redirect(url_for('ai_engine_page'))
+
+        file_path = os.path.join(UPLOAD_FOLDER, filename)
+
+        # Try to open and normalize the image (convert to RGB and save as JPEG)
+        try:
+            image.stream.seek(0)
+            img = Image.open(image.stream).convert('RGB')
+            # save normalized JPEG to disk
+            img.save(file_path, format='JPEG', quality=90)
+        except UnidentifiedImageError:
+            flash('The uploaded file is not a valid image. Please upload a JPG/PNG image.', 'danger')
+            return redirect(url_for('ai_engine_page'))
+        except Exception as e:
+            flash(f'Could not process the uploaded file: {str(e)}', 'danger')
+            return redirect(url_for('ai_engine_page'))
         print(file_path)
         pred = prediction(file_path)
         title = disease_info['disease_name'][pred]
-        description =disease_info['description'][pred]
+        description = disease_info['description'][pred]
         prevent = disease_info['Possible Steps'][pred]
         image_url = disease_info['image_url'][pred]
         supplement_name = supplement_info['supplement name'][pred]
         supplement_image_url = supplement_info['supplement image'][pred]
         supplement_buy_link = supplement_info['buy link'][pred]
-        return render_template('submit.html' , title = title , desc = description , prevent = prevent , 
-                               image_url = image_url , pred = pred ,sname = supplement_name , simage = supplement_image_url , buy_link = supplement_buy_link)
+        return render_template('submit.html', title=title, desc=description, prevent=prevent,
+                               image_url=image_url, pred=pred, sname=supplement_name, simage=supplement_image_url, buy_link=supplement_buy_link)
 
 @app.route('/market', methods=['GET', 'POST'])
 def market():
-    return render_template('market.html', supplement_image = list(supplement_info['supplement image']),
-                           supplement_name = list(supplement_info['supplement name']), disease = list(disease_info['disease_name']), buy = list(supplement_info['buy link']))
+    # Build market items by combining supplement_info with a sample image from data/500_images when available
+    out_static_samples = os.path.join(app.root_path, 'static', 'market_samples')
+    os.makedirs(out_static_samples, exist_ok=True)
+
+    # read manifest of augmented images to find samples
+    manifest_path = Path(__file__).resolve().parents[1] / 'data' / '500_images' / 'manifest.csv'
+    sample_files = []
+    if manifest_path.exists():
+        import csv
+        with open(manifest_path, newline='', encoding='utf-8') as mf:
+            reader = csv.DictReader(mf)
+            for r in reader:
+                # created file name
+                if r.get('created'):
+                    sample_files.append(r['created'])
+
+    def normalize_key(k: str) -> str:
+        return k.lower().replace('___', '_').replace(' ', '_').replace(',', '').replace('(', '').replace(')', '')
+
+    items = []
+    for _, row in supplement_info.iterrows():
+        # skip supplements with missing/NaN names or images
+        sname = row.get('supplement name', '')
+        simg = row.get('supplement image', '')
+        if sname is None or str(sname).strip().lower() in ('', 'nan'):
+            continue
+        key = str(row.get('disease_name', ''))
+        norm = normalize_key(key)
+        sample_url = ''
+        # find a sample file that contains the normalized key
+        for fname in sample_files:
+            if norm in fname.lower():
+                src = Path(__file__).resolve().parents[1] / 'data' / '500_images' / fname
+                if src.exists():
+                    dest = Path(out_static_samples) / fname
+                    try:
+                        if not dest.exists():
+                            import shutil
+                            shutil.copy2(src, dest)
+                        # create a URL relative to /static
+                        sample_url = url_for('static', filename=f'market_samples/{fname}')
+                    except Exception:
+                        sample_url = ''
+                    break
+
+        items.append({
+            'disease_key': key,
+            'supplement_name': row.get('supplement name', ''),
+            'supplement_image': row.get('supplement image', ''),
+            'buy_link': row.get('buy link', ''),
+            'sample_image': sample_url,
+        })
+
+    return render_template('market.html', items=items)
 
 if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0',port=80)

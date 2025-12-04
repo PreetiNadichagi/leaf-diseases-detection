@@ -1,0 +1,609 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+	<head>
+		<meta charset="utf-8" />
+<noscript><style>form.antibot * :not(.antibot-message) { display: none !important; }</style>
+</noscript>
+<!-- Google tag (gtag.js) -->
+<script async  src="https://www.googletagmanager.com/gtag/js?id=G-YVFVPTW2CZ"></script>
+<script >
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YVFVPTW2CZ');
+</script>
+<meta name="description" content="North Dakota State University Agriculture" />
+<meta name="abstract" content="A tradition of excellence in teaching, research and Extension" />
+<meta name="geo.region" content="US-ND" />
+<link rel="canonical" href="https://www.ndsu.edu/agriculture/extension/publication-search" />
+<link rel="shortlink" href="https://www.ndsu.edu/agriculture/extension/publication-search" />
+<meta name="generator" content="Drupal 8 (http://drupal.org)" />
+<link rel="image_src" href="/themes/citizen_patterns/image/NDSU_logo_type_black.jpg" />
+<meta property="og:site_name" content="NDSU Agriculture" />
+<meta property="og:type" content="Article" />
+<meta property="og:url" content="https://www.ndsu.edu/agriculture/extension/publication-search" />
+<meta property="og:title" content="Publication Search" />
+<meta property="og:description" content="North Dakota State University Agriculture - A tradition of excellence in teaching, research and Extension" />
+<meta property="og:image" content="https://www.ndsu.edu/themes/citizen_patterns/image/NDSU_logo_type_black.jpg" />
+<meta property="og:image:alt" content="NDSU Logo" />
+<meta property="og:country_name" content="US" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@NDSUAgComm" />
+<meta name="twitter:title" content="Publication Search" />
+<meta name="twitter:description" content="North Dakota State University Agriculture - A tradition of excellence in teaching, research and Extension" />
+<meta name="twitter:image:alt" content="NDSU logo" />
+<meta name="twitter:image" content="https://www.ndsu.edu/themes/citizen_patterns/image/NDSU-logo-twitter.jpg" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/agriculture/core/misc/favicon.ico" type="image/vnd.microsoft.icon" />
+<script>window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};a2a_config.templates = {
+    email: {
+        subject: "Check this out: ${title}",
+        body: "Click the link:\n${link}"
+    }
+};</script>
+<style>.a2a_svg { border-radius: 0 !important; }</style>
+
+		<title>Publication Search | NDSU Agriculture</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<link rel="stylesheet" media="all" href="/agriculture/sites/default/files/css/css_hF2c1T-AQ95AuRSmoVstkoN4MF3QIv7EYI-wYyFrkpQ.css?delta=0&amp;language=en&amp;theme=citizen_patterns&amp;include=eJxljFEOwjAMQy9UmiOhrM1GoE2rJoWV0zONjR9-LPtZNsZoBWUAHsbPrYi5wMZvkmvoaiXDGZdUJky_tqIZNVH48ovaSCzLf6-UKGyvpRHE1ismj3dcHa22DR4nO6LTXqnNrDdgYXM61CjDhEruyfRS2NXnEnuiD6O0TQU" />
+<link rel="stylesheet" media="all" href="/agriculture/sites/default/files/css/css_KwwGmRdd7Z31aWtp-JhvQYsbltbIZttFuP44Yi_0U3c.css?delta=1&amp;language=en&amp;theme=citizen_patterns&amp;include=eJxljFEOwjAMQy9UmiOhrM1GoE2rJoWV0zONjR9-LPtZNsZoBWUAHsbPrYi5wMZvkmvoaiXDGZdUJky_tqIZNVH48ovaSCzLf6-UKGyvpRHE1ismj3dcHa22DR4nO6LTXqnNrDdgYXM61CjDhEruyfRS2NXnEnuiD6O0TQU" />
+
+		<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/agriculture\/","pathPrefix":"","currentPath":"extension\/publication-search","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en","currentQuery":{"noscroll":"","site_search_api_fulltext":""}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJx1keFuwyAMhF-IhkeKHOIQFoMpNm2zp2_apZG2sD_W3X06C2EYR2VIq4VddFPhpMYFDd-YeldFOdqP9cQD0EEzqGJJYn_yi-hKIfkzj5jqZSB2y5ll8FjOsSAUN_9X2umr24KETg0-dHvNYsdSM1C3W-OZPWGv4K3fxl_fwRc8fofRXGtwy3vZoVpZH1LQJshM6xSIjNSMZQoy20O1sn7mG5aQFLdjtLhEIBJXEFOb15xZtp_hNleubv70V1GMdgBBcwt4F_ueXeSxEj4BdufaEg","theme":"citizen_patterns","theme_token":null},"ajaxTrustedUrl":{"\/agriculture\/extension\/publication-search":true,"\/agriculture\/site-search":true},"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_environment":false},"tagIds":["GTM-M2Q8HJ8"]},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":true,"extNofollow":false,"extTitleNoOverride":false,"extNoreferrer":false,"extFollowNoOverride":false,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"","extInclude":"","extCssExclude":".plone-news\r\n","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","whitelistedDomains":[],"extExcludeNoreferrer":""}},"superfish":{"superfish-extension":{"id":"superfish-extension","sf":{"delay":"200","animation":{"opacity":"show","height":"show"},"speed":0,"autoArrows":false,"dropShadows":false},"plugins":{"touchscreen":{"behaviour":"0","disableHover":0,"cloneParent":0,"mode":"useragent_predefined"},"smallscreen":{"cloneParent":0,"mode":"window_width","breakpoint":984,"accordionButton":"2"},"supposition":true}}},"quicklink":{"admin_link_container_patterns":["#block-local-tasks-block a",".block-local-tasks-block a","#drupal-off-canvas a","#toolbar-administration a"],"ignore_admin_paths":true,"ignore_ajax_links":true,"ignore_file_ext":true,"total_request_limit":0,"concurrency_throttle_limit":0,"idle_wait_timeout":2000,"viewport_delay":0,"debug":false,"url_patterns_to_ignore":["user\/logout","#","\/admin","\/edit"]},"user":{"uid":0,"permissionsHash":"9aa0c19f725222bf32357acdf4a3b420dbc45ce72c0c52f0257f20813cc9b324"}}</script>
+<script src="/agriculture/sites/default/files/js/js_LvgohO3LgvZeprafoODRLN9DszTJrlIc_A0E8y6_aRs.js?scope=header&amp;delta=0&amp;language=en&amp;theme=citizen_patterns&amp;include=eJx1kOFugzAMhF8okEdCbjDBw9hp4kywpx_dUKWW9I91vk9nWQfjaAqyezhFP2UVc4GMflCGBGaYpfjIegPuiu1MEq98RandjTUsV5YgYr7aBSGH-VPopI9sCzIGc7jZ8c3ix1wTcH-uLqpGxsEg-niM972HL9hezdXdK4Xl79hTtbyBhKwJkvI-EbMrNWGeqMz-qVreMOs3ZhLDo-4WLyswl5ARpc1rSlqOZrTNTWuY__O_JBvB-w"></script>
+<script src="/agriculture/modules/contrib/google_tag/js/gtag.js?t6ni2e"></script>
+<script src="/agriculture/modules/contrib/google_tag/js/gtm.js?t6ni2e"></script>
+
+								<link rel="apple-touch-icon" sizes="180x180" href="/agriculture/themes/citizen_patterns/favicons/apple-touch-icon.png">
+			<link rel="icon" type="image/png" sizes="32x32" href="/agriculture/themes/citizen_patterns/favicons/favicon-32x32.png">
+			<link rel="icon" type="image/png" sizes="16x16" href="/agriculture/themes/citizen_patterns/favicons/favicon-16x16.png">
+			<link rel="manifest" href="/agriculture/themes/citizen_patterns/favicons/site.webmanifest">
+			<link rel="mask-icon" href="/agriculture/themes/citizen_patterns/favicons/safari-pinned-tab.svg" color="#5bbad5">
+			<link rel="shortcut icon" href="/agriculture/themes/citizen_patterns/favicons/favicon.ico">
+			<link re="preload" as="font" crossorigin="crossorigin" type="font/woff2" href=""
+			<meta name="msapplication-TileColor" content="#da532c">
+			<meta name="msapplication-config" content="/agriculture/themes/citizen_patterns/favicons/browserconfig.xml">
+			<meta name="theme-color" content="#ffffff">
+			<link rel="preconnect" href="https://cloud.typography.com">
+			<link href="/agriculture/themes/citizen_patterns/fonts/font-awesome/css/fontawesome.css" rel="stylesheet">
+			<link href="/agriculture/themes/citizen_patterns/fonts/font-awesome/css/brands.css" rel="stylesheet">
+			<link href="/agriculture/themes/citizen_patterns/fonts/font-awesome/css/solid.css" rel="stylesheet">
+			<link href="/agriculture/themes/citizen_patterns/fonts/font-awesome/css/v5-font-face.css" rel="stylesheet">
+						</head>
+	<body  class="role-anonymous path-extension">
+		<div class="overflow-guard">
+			<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M2Q8HJ8"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+			  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+
+<div class="layout-container">
+
+			<header role="banner" class="site-header">
+	<a href="#block-main-menu" class="visually-hidden focusable">Skip to main navigation</a>
+	<a href="#main-content" class="visually-hidden focusable">Skip to main content</a>
+
+			  <div class="preheader">
+    
+  
+<nav aria-labelledby="menu-title-extension-secondary" id="block-extension-secondary-menu" class="block--system-menu extension-secondary block-extension-secondary-menu">
+    <h2 id="menu-title-extension-secondary" class="block-title visually-hidden">Extension (Secondary)</h2>
+  
+        <div class="secondary-menu">
+	
+              <ul class="menu-start">
+                    <li class="menu-item item-level-1">
+        <a href="/agriculture/extension/subscribe" data-drupal-link-system-path="node/2779">Subscribe</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="/agriculture/ag-home/events" data-drupal-link-system-path="node/92">Events</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="/agriculture/extension/contact-us-0" data-drupal-link-system-path="node/49">Contact</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="/agriculture/extension/about-ndsu-extension" data-drupal-link-system-path="node/44">About</a>
+              </li>
+        </ul>
+  
+
+</div>
+  </nav>
+
+  </div>
+
+	
+					  <div class="header">
+    
+	<div id="block-citizen-patterns-branding" class="block block-system-branding-block">
+      
+                  
+    	
+<a href="https://www.ndsu.edu" title="Home" rel="home">
+	  		<img class="logo" src="/agriculture/themes/citizen_patterns/logo.svg" alt="Home" />
+	
+	</a>
+  </div>
+
+
+  
+
+
+<nav aria-labelledby="block-main-menu" id="block-main-menu" class="block--system-menu main-navigation block-main-menu">
+    <h2 class="block-title visually-hidden">Main navigation</h2>
+  
+      	<a href="#" class="main-menu-toggle"><span class="visually-hidden">Open main menu</span></a>
+  	<div id="main-menu-wrapper">
+    	
+              <ul class="menu-start">
+                    <li class="menu-item item-level-1">
+        <a href="https://www.ndsu.edu/agriculture">Ag Home</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="https://www.ndsu.edu/agriculture/academics">Academics</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="https://www.ndsu.edu/agriculture/ag-hub">Ag Hub</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="https://www.ndsu.edu/agriculture/ag-research">Ag Research</a>
+              </li>
+                <li class="menu-item item-level-1">
+        <a href="https://www.ndsu.edu/agriculture/extension">Extension</a>
+              </li>
+        </ul>
+  
+
+
+  	</div>
+  </nav>
+
+	<div class="site-search-form block block-site-search" data-drupal-selector="site-search-form" id="block-citizen-patterns-sitesearch" role="search">
+      
+                  
+      
+  
+<div class="t-search-wrapper"><a href="#" class="t-search" role="button" aria-label="toggle-search" aria-controls="search-form-wrapper"><i class="fas fa-search"></i></a></div>
+<div class="t-search-close"><a href="#" class="close-search" role="button" aria-label="toggle-search-close" aria-controls="search-form-wrapper"><span class="visually-hidden">Close search</span></a></div>
+<div id="search-form-wrapper" aria-hidden="true">
+			  <form action="/agriculture/site-search" method="get" id="site-search-form" accept-charset="UTF-8">
+  <div class="js-form-item form-item js-form-type-textfield form-item-site-search-api-fulltext js-form-item-site-search-api-fulltext form-no-label custom-options">
+      <label for="edit-site-search-api-fulltext" class="visually-hidden">Search</label>
+        <input data-drupal-selector="edit-site-search-api-fulltext" type="text" id="edit-site-search-api-fulltext" name="site_search_api_fulltext" value="" size="30" maxlength="128" placeholder="Search" class="form-text" />
+
+        </div>
+<div data-drupal-selector="edit-site-search-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-site-search-actions"><input data-drupal-selector="edit-site-search-submit" type="submit" id="edit-site-search-submit" value="Search" class="button js-form-submit form-submit" />
+<i class="fas fa-search"></i></div>
+
+</form>
+
+		</div>  </div>
+
+  </div>
+
+			
+			<div class="section-navigation">
+							  <div class="navigation">
+    
+	<div id="block-extension" class="block block-superfishextension">
+      
+                  
+    	
+<ul id="superfish-extension" class="menu sf-menu sf-extension sf-horizontal sf-style-none" role="menu" aria-label="Menu">
+  
+
+            
+  <li id="extension-menu-link-content9e325469-1751-4268-8307-656d5355170a" class="sf-depth-1 menuparent" role="none">
+              <a href="/agriculture/extension/extension-topics" class="sf-depth-1 menuparent" role="menuitem" aria-haspopup="true" aria-expanded="false">Extension Topics</a>
+                  <ul role="menu">      
+
+  
+  <li id="extension-menu-link-content627fd43a-30f6-49a8-b75d-170ed6c42765" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/extension/extension-topics/north-dakota-4-h-youth-development" class="sf-depth-2" role="menuitem">4-H Youth Development</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-contentdaa23e69-1506-47f1-9c58-03e9d0f965d1" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/ag-hub" class="sf-depth-2" role="menuitem">Agriculture</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-contentd2418305-0c98-479c-8da5-0f43ee05b6e6" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/ag-hub/ag-topics/disasters" class="sf-depth-2" role="menuitem">Disasters</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-contentf19d20c8-4f2f-4065-81f9-1750cc383142" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/extension/extension-topics/food-and-nutrition" class="sf-depth-2" role="menuitem">Food and Nutrition</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-contentbfa0ed97-a9c6-482a-8f27-36d70303364b" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/extension/extension-topics/gardening-and-horticulture" class="sf-depth-2" role="menuitem">Gardening and Horticulture</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-contente82a004e-4675-4bf0-acba-7ad5da619fe5" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/extension/extension-topics/family" class="sf-depth-2" role="menuitem">Family</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-content695c2ebd-c1ec-4859-8435-010fdf8a81a3" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/extension/extension-topics/leadership-and-civic-engagement" class="sf-depth-2" role="menuitem">Leadership and Civic Engagement</a>
+                      </li>
+
+
+  
+  <li id="extension-menu-link-contentbcda720c-14ba-4aab-926b-57979013539c" class="sf-depth-2 sf-no-children" role="none">
+              <a href="/agriculture/extension/extension-topics/your-home" class="sf-depth-2" role="menuitem">Your Home</a>
+                      </li>
+
+
+      </ul>              </li>
+
+
+  
+  <li id="extension-menu-link-contentd697171e-7c64-4dea-8472-237a8a055677" class="sf-depth-1 sf-no-children" role="none">
+              <a href="/agriculture/extension/county-extension-offices" class="sf-depth-1" role="menuitem">County Extension Offices</a>
+                      </li>
+
+
+</ul>
+
+  </div>
+
+  </div>
+
+					</div>
+		
+</header>
+	
+			
+		
+
+		
+
+		
+
+		
+
+		
+
+	
+			<main role="main" class="main-page-content">
+			<a id="main-content" tabindex="-2"></a>
+							<div class="layout-content">
+													  <div class="content">
+    
+	<div class="views-element-container block views-block block-alert block-sitewide" id="block-views-block-alert-sitewide">
+      
+                  
+    	<div><div class="view alert sitewide js-view-dom-id-e4c493587e03ee2ba9ae706f084fc695f2c033f2508d75f100e52ef3f70d5698">
+  
+  
+  
+
+  
+              
+          
+    
+          
+        
+              
+              
+          
+    
+          
+        
+    
+
+                
+    
+  </div>
+</div>
+
+  </div>
+<div data-drupal-messages-fallback class="hidden"></div>
+
+	<div id="block-citizen-patterns-content" class="block block-system-main-block">
+      
+                  
+    	<div class="views-element-container">
+
+<div		
+		 class="view site-search page-1"
+	>
+	<h1 class="page-title">Publication Search</h1>
+	
+	<div class="search-page-block">
+		<div class="search-form-outer">
+					<div class="exposed-form-outer">
+			<form class="views-exposed-form" data-drupal-selector="views-exposed-form-site-search-page-1" action="/agriculture/extension/publication-search" method="get" id="views-exposed-form-site-search-page-1" accept-charset="UTF-8">
+  
+<div class="keyword-wrapper">
+	<div class="js-form-item form-item js-form-type-textfield form-item-site-search-api-fulltext js-form-item-site-search-api-fulltext custom-options">
+      <label for="edit-site-search-api-fulltext">Site Wide Search</label>
+        <input placeholder="Enter keyword(s)" data-drupal-selector="edit-site-search-api-fulltext" type="text" id="edit-site-search-api-fulltext" name="site_search_api_fulltext" value="" size="30" maxlength="128" class="form-text" />
+
+        </div>
+
+	<a href="#" class="filter-toggle">Advanced Search</a>
+</div>
+<div class="advanced-filters">
+	<div class="advanced-inner">
+		<div class="js-form-item form-item js-form-type-select form-item-field-tags js-form-item-field-tags custom-options">
+      <label for="edit-field-tags">Tags</label>
+        
+<select data-drupal-selector="edit-field-tags" multiple="multiple" name="field_tags[]" id="edit-field-tags" size="9" class="form-select"><option value="724">4-H</option><option value="606">4-H-camps</option><option value="646">4-H-contests</option><option value="665">4-H-fair</option><option value="627">ag technology</option><option value="628">ag technology-machinery</option><option value="629">ag technology-precision ag</option><option value="658">beef</option><option value="267">business</option><option value="731">climate office</option><option value="630">community</option><option value="44">crops</option><option value="268">crops-alfalfa</option><option value="271">crops-alternative</option><option value="272">crops-barley</option><option value="273">crops-canola</option><option value="274">crops-chickpeas</option><option value="275">crops-corn</option><option value="276">crops-cover</option><option value="91">crops-drainage</option><option value="472">crops-drought</option><option value="97">crops-dry beans</option><option value="98">crops-fertilizer</option><option value="278">crops-field peas</option><option value="279">crops-flax</option><option value="79">crops-forages</option><option value="280">crops-grain drying</option><option value="281">crops-grain storage</option><option value="518">crops-hemp</option><option value="282">crops-irrigation</option><option value="283">crops-lentils</option><option value="284">crops-oats</option><option value="285">crops-pest management</option><option value="286">crops-pesticides</option><option value="287">crops-plant diseases</option><option value="288">crops-potatoes</option><option value="632">crops-pulses</option><option value="726">crops-rye</option><option value="290">crops-safflowers</option><option value="209">crops-soybeans</option><option value="291">crops-sugarbeets</option><option value="292">crops-sunflowers</option><option value="293">crops-weeds</option><option value="294">crops-wheat</option><option value="295">disasters</option><option value="296">disasters-agrosecurity</option><option value="81">disasters-drought</option><option value="297">disasters-flood</option><option value="735">disasters-summer storm</option><option value="633">disasters-wildfire</option><option value="298">disasters-winter storm</option><option value="734">disasters–summer storm</option><option value="299">energy</option><option value="300">environment</option><option value="302">environment-pesticides</option><option value="644">environment-range management</option><option value="303">environment-reclamation</option><option value="304">environment-waste management</option><option value="305">environment-water</option><option value="306">environment-wildlife</option><option value="206">family</option><option value="307">family-adolescence</option><option value="308">family-adult development</option><option value="309">family-aging</option><option value="634">family-caregiving</option><option value="310">family-child development</option><option value="208">family-parenting</option><option value="311">family-relationships</option><option value="635">farm economics</option><option value="636">farm economics-budgets</option><option value="637">farm economics-management</option><option value="727">farm economics-marketing</option><option value="631">farm safety</option><option value="732">field-day-dickinson</option><option value="733">field-day-williston</option><option value="317">finance</option><option value="318">finance-estate</option><option value="319">finance-family</option><option value="320">finance-planning</option><option value="656">flood</option><option value="70">food</option><option value="638">food-entrepreneurship</option><option value="323">food-nutrition</option><option value="321">food-preparation</option><option value="322">food-preservation</option><option value="73">food-safety</option><option value="736">hay</option><option value="324">home</option><option value="325">home-buildings</option><option value="326">home-pests</option><option value="327">home-safety</option><option value="328">home-septic systems</option><option value="329">home-water</option><option value="330">horticulture</option><option value="640">horticulture-flowers</option><option value="332">horticulture-fruits</option><option value="333">horticulture-houseplants</option><option value="334">horticulture-landscaping</option><option value="335">horticulture-lawns</option><option value="336">horticulture-pests</option><option value="337">horticulture-plant diseases</option><option value="338">horticulture-soils</option><option value="641">horticulture-trees</option><option value="340">horticulture-vegetables</option><option value="341">horticulture-weeds</option><option value="659">HPAI</option><option value="639">human health</option><option value="642">human health-fitness</option><option value="643">human health-mental</option><option value="372">lawngarden-general</option><option value="345">leadership</option><option value="63">livestock</option><option value="347">livestock-animal health</option><option value="76">livestock-beef cattle</option><option value="348">livestock-dairy cattle</option><option value="349">livestock-economics</option><option value="350">livestock-feeding</option><option value="728">livestock-goat</option><option value="351">livestock-grazing</option><option value="263">livestock-horses</option><option value="480">livestock-management</option><option value="99">livestock-manure</option><option value="353">livestock-pests</option><option value="354">livestock-poultry</option><option value="355">livestock-sheep</option><option value="356">livestock-swine</option><option value="357">livestock-water</option><option value="358">livestock-wildlife</option><option value="660">meat</option><option value="717">pollinators</option><option value="664">reports-annual</option><option value="352">small farm</option><option value="723">soil</option><option value="84">soil health</option><option value="626">staff</option><option value="657">staff-new hire</option><option value="663">youth</option></select>
+        </div>
+
+		
+	</div>
+</div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit-site-search" type="submit" id="edit-submit-site-search" value="Search" class="button js-form-submit form-submit" />
+<input data-drupal-selector="edit-reset" type="submit" id="edit-reset" name="op" value="Reset" class="button js-form-submit form-submit" />
+</div>
+
+
+</form>
+
+		</div>
+			</div>
+	</div><div class="results-header">
+			<h2>Search Results:</h2>
+		</div>
+		<div class="view-content">
+			    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/handling-food-through-floods" hreflang="en">Handling Food Through Floods</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/emergency-contact-wallet-card" hreflang="en">Emergency Contact Wallet Card</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/9-1-1-phone-call-wallet-card" hreflang="en">9-1-1 Phone Call Wallet Card</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/5x7-emergency-contacts-decal" hreflang="en">5x7 Emergency Contacts Decal</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/5x7-9-1-1-phone-call-decal" hreflang="en">5x7 9-1-1 Phone Call Decal</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/9-1-1-phone-call-wallet-card-spanish-version" hreflang="en">9-1-1 Phone Call Wallet Card - Spanish Version</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/emergency-contact-wallet-card-spanish-version" hreflang="en">Emergency Contact Wallet Card - Spanish Version</a></h3></span></div>
+  </div>
+    <div class="views-row">
+    <div class="views-field views-field-title"><span class="field-content"><h3><a href="/agriculture/extension/publications/5x7-emergency-contacts-decal-spanish-version" hreflang="en">5x7 Emergency Contacts Decal - Spanish Version</a></h3></span></div>
+  </div>
+		</div><div class="view-footer"><span class="results-count">Results: 1 - 8 of 953</span>
+<span class="count-shim">120</span></div>
+
+
+
+
+
+
+  <nav class="pager" aria-labelledby="pagination-heading">
+    <div id="pagination-heading" class="visually-hidden">Pagination</div>
+
+          <ul class="pager__items js-pager__items pager-smart">
+      	
+        
+                  <li class="pager__item pager__item--previous disabled">
+            <a href="" title="Go to previous page" rel="prev">
+              <span class="visually-hidden">Previous page</span>
+              <span aria-hidden="true">Prev</span>
+            </a>
+          </li>
+        
+        
+                					        		    
+  					        		          <li class="pager__current">Page 1 of	          </li>
+	                    						            <li class="pager__item is-active pager__number" data-page="1">
+	              	                	              	              <a href="?noscroll=&amp;site_search_api_fulltext=&amp;page=0" title="Current page" aria-current="page">
+	                <span class="visually-hidden">
+	                  Current page
+	                </span>1</a>
+	            </li>
+	                      						            <li class="pager__item pager__number" data-page="2">
+	              	                	              	              <a href="?noscroll=&amp;site_search_api_fulltext=&amp;page=1" title="Go to page 2">
+	                <span class="visually-hidden">
+	                  Page
+	                </span>2</a>
+	            </li>
+	                      						            <li class="pager__item pager__number" data-page="3">
+	              	                	              	              <a href="?noscroll=&amp;site_search_api_fulltext=&amp;page=2" title="Go to page 3">
+	                <span class="visually-hidden">
+	                  Page
+	                </span>3</a>
+	            </li>
+	                      						            <li class="pager__item pager__number" data-page="4">
+	              	                	              	              <a href="?noscroll=&amp;site_search_api_fulltext=&amp;page=3" title="Go to page 4">
+	                <span class="visually-hidden">
+	                  Page
+	                </span>4</a>
+	            </li>
+	                      						            <li class="pager__item pager__number" data-page="5">
+	              	                	              	              <a href="?noscroll=&amp;site_search_api_fulltext=&amp;page=4" title="Go to page 5">
+	                <span class="visually-hidden">
+	                  Page
+	                </span>5</a>
+	            </li>
+	                            
+        
+                          <li class="pager__item pager__item--next">
+            <a href="?noscroll=&amp;site_search_api_fulltext=&amp;page=1" title="Go to next page" rel="next">
+              <span class="visually-hidden">Next page</span>
+              <span aria-hidden="true">Next</span>
+            </a>
+          </li>
+        
+              </ul>
+      </nav>
+
+</div>
+
+
+</div>
+
+  </div>
+
+  </div>
+
+										</div>						
+			
+			
+		</main>
+	
+						<section class="prefooter-wrapper" role="complementary" aria-labelledby="prefooter-section">
+	<h2 class="visually-hidden" id="prefooter-section">This is the prefooter section</h2>
+	<div class="prefooter-inner">	
+							  <div class="prefooter">
+    
+	<div id="block-logoaddress" class="block block-block-content7142daf1-fa15-4e7d-bb57-6ce176ffd93f block-image-text block-logo--address block-5">
+      
+                  
+    	
+
+  
+      <div class="field field-image entity-reference">
+        
+<article class="media-item image default" data-quickedit-entity-id="media/19">
+  
+    		<div class="media-image-wrapper">
+		
+
+  
+      <div class="field field-media-image image">
+          <img loading="lazy" src="/agriculture/sites/default/files/2025-09/NDSU-logo.png" width="600" height="60" alt="NDSU logo" />
+
+      </div>
+    
+		
+	</div>
+	
+  </article>
+      </div>
+    
+
+  
+      <div class="field body text-with-summary">
+        		<p>1230 Albrecht Blvd, Fargo ND 58102<br>Mailing address: NDSU Dept. 7520, PO Box 6050, Fargo, ND 58108-6050</p>
+      </div>
+    
+  </div>
+
+	<div data-quickedit-entity-id="block_content/2" id="block-footerabout" class="block block-block-content16ff8902-af86-4632-aa2b-baf91194b49b block-basic block-footer-about block-2">
+      
+                  
+    	
+
+  
+      <div class="field body text-with-summary">
+        		<p>North Dakota State University is distinctive as a student-focused, land-grant, research university. NDSU Agriculture educates students with interests in agriculture, food systems and natural resources; fosters communities through partnerships that educate the public; provides creative, cost-effective solutions to current problems; and pursues fundamental and applied research to help shape a better world.</p>
+      </div>
+    
+  </div>
+
+  
+<nav aria-labelledby="menu-title-footer" id="block-footer-menu" class="block--system-menu quicklinks block-footer-menu">
+    <h2 id="menu-title-footer" class="block-title visually-hidden">Quicklinks</h2>
+  
+        
+              <ul>
+              <li>
+        <a href="/agriculture/ag-home/about" data-drupal-link-system-path="node/2869">About</a>
+              </li>
+          <li>
+        <a href="/agriculture/ag-home/news" data-drupal-link-system-path="node/91">News</a>
+              </li>
+          <li>
+        <a href="/agriculture/ag-home/events" data-drupal-link-system-path="node/92">Events</a>
+              </li>
+          <li>
+        <a href="/agriculture/ag-home/directory" data-drupal-link-system-path="node/47">Directory</a>
+              </li>
+          <li>
+        <a href="https://www.ndsu.edu/employment/">Employment</a>
+              </li>
+          <li>
+        <a href="/agriculture/ag-home/media" data-drupal-link-system-path="node/5346">Media</a>
+              </li>
+          <li>
+        <a href="https://ndusbpos.sharepoint.com/sites/NDSU_Agriculture/SitePages/Ag_Home.aspx">Employees</a>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+  </div>
+
+					</div>
+</section>
+
+			
+						
+
+
+<footer role="contentinfo" class="site-footer">
+	<div class="footer-inner">	
+							  <div class="footer">
+    
+	<div data-quickedit-entity-id="block_content/3" id="block-footercopyright" class="block block-block-contenta809c6bf-f07f-4590-8ca3-722c530d29ac block-basic block-footer-copyright block-3">
+      
+                  
+    	
+	
+<div class="field body copyright">
+	<span class="copyright-year">©2025</span><p>North Dakota State University, an equal opportunity, affirmative action institution.</p></div>  </div>
+
+	<div data-quickedit-entity-id="block_content/4" id="block-footercontact" class="block block-block-content0391c0e4-d7e3-447a-8420-50adc9323e17 block-basic block-footer-contact block-4">
+      
+                  
+    	
+
+  
+      <div class="field body text-with-summary">
+        		<p><a href="https://www.ndsu.edu/privacy/">Privacy Statement</a> | <a href="https://www.ndsu.edu/equity/about/required_non_discrimination_statement/">Non-discrimination Statement</a></p>
+      </div>
+    
+  </div>
+
+  </div>
+
+					
+<div class="back-anchor"><a href="#" role="button" aria-label="back-to-top"></a></div>					</div>
+</footer>
+
+
+			</div>
+
+  </div>
+
+			
+		</div>
+		<script src="https://polyfill-fastly.io/v3/polyfill.min.js?features=IntersectionObserver%2CIntersectionObserverEntry%2CURL%2CObject.assign%2CArray.from%2CArray.prototype.includes%2CString.prototype.includes%2CElement.prototype.matches%2CPromise%2CPromise.prototype.finally"></script>
+<script src="https://unpkg.com/quicklink@2.3.0/dist/quicklink.umd.js"></script>
+<script src="/agriculture/sites/default/files/js/js_w-DazjwMoYmTLu_eqnguI6kiCbBUhXt64vi9diU9N1o.js?scope=footer&amp;delta=2&amp;language=en&amp;theme=citizen_patterns&amp;include=eJx1kOFugzAMhF8okEdCbjDBw9hp4kywpx_dUKWW9I91vk9nWQfjaAqyezhFP2UVc4GMflCGBGaYpfjIegPuiu1MEq98RandjTUsV5YgYr7aBSGH-VPopI9sCzIGc7jZ8c3ix1wTcH-uLqpGxsEg-niM972HL9hezdXdK4Xl79hTtbyBhKwJkvI-EbMrNWGeqMz-qVreMOs3ZhLDo-4WLyswl5ARpc1rSlqOZrTNTWuY__O_JBvB-w"></script>
+<script src="https://static.addtoany.com/menu/page.js" defer></script>
+<script src="/agriculture/sites/default/files/js/js_nf2PJudVUElg_KdzZVcKUEOXpZkKea8nVZ29zeyg-NA.js?scope=footer&amp;delta=4&amp;language=en&amp;theme=citizen_patterns&amp;include=eJx1kOFugzAMhF8okEdCbjDBw9hp4kywpx_dUKWW9I91vk9nWQfjaAqyezhFP2UVc4GMflCGBGaYpfjIegPuiu1MEq98RandjTUsV5YgYr7aBSGH-VPopI9sCzIGc7jZ8c3ix1wTcH-uLqpGxsEg-niM972HL9hezdXdK4Xl79hTtbyBhKwJkvI-EbMrNWGeqMz-qVreMOs3ZhLDo-4WLyswl5ARpc1rSlqOZrTNTWuY__O_JBvB-w"></script>
+
+								</body>
+</html>
